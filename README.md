@@ -26,8 +26,8 @@ I am a 4th-year B.Tech Computer Science student and a MERN Full Stack Developer 
 
 | 🌐 Frontend | ⚙️ Backend & DB | 🚀 Languages & DSA | 🛠️ Tooling & DevOps |
 | :--- | :--- | :--- | :--- |
-| HTML, CSS, JavaScript | Node.js, Express.js | Java (DSA) | Git, GitHub |
-| React.js, Tailwind CSS | MongoDB, MongoDB Atlas | Python | VS Code, Postman |
+| HTML, CSS, JavaScript | Node.js, Express.js | Java | Git, GitHub |
+| React.js, Tailwind CSS | MongoDB, MongoDB Atlas | DSA| VS Code, Postman |
 | Responsive UI/UX | RESTful APIs | JAVA / Problem Solving | Google Cloud / CLI |
 
 ---
