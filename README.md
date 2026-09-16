@@ -1,7 +1,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=500&height=50&lines=I'M+SAHIL+RAZA;MERN+Full+Stack+Developer;Java+%26+DSA+Enthusiast;Web+Dev+Intern+@+ANSH+InfoTech" alt="Typing Effect" />
 </p>
-<h1 align="center">I'M SAHIL RAZA</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/MERN-FULLSTACK-blue?style=for-the-badge&logo=react&logoColor=white" />
