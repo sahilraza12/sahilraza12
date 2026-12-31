@@ -1,80 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240">
-  <defs>
-    <clipPath id="marqueeClip"><rect x="260" y="54" width="716" height="162" rx="12"/></clipPath>
-    <linearGradient id="fadeEdge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#050811" stop-opacity="1"/>
-      <stop offset="8%" stop-color="#050811" stop-opacity="0"/>
-      <stop offset="92%" stop-color="#050811" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#050811" stop-opacity="1"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 295" width="1000" height="295">
   <style>
     .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     .mono { font-family: 'Consolas', 'Courier New', monospace; }
-    .orb1 { transform-origin: 132px 124px; animation: cw 16s linear infinite; }
-    .orb2 { transform-origin: 132px 124px; animation: ccw 10s linear infinite; }
-    @keyframes cw { to { transform: rotate(360deg); } }
-    @keyframes ccw { to { transform: rotate(-360deg); } }
-    .mq-left { animation: scrollLeft 16s linear infinite; }
-    .mq-right { animation: scrollRight 18s linear infinite; }
-    @keyframes scrollLeft { 0% { transform: translateX(0px); } 100% { transform: translateX(-760px); } }
-    @keyframes scrollRight { 0% { transform: translateX(-760px); } 100% { transform: translateX(0px); } }
+    .orbit-1 { transform-origin: 148px 150px; animation: spinCW 18s linear infinite; }
+    .orbit-2 { transform-origin: 148px 150px; animation: spinCCW 11s linear infinite; }
+    .orbit-3 { transform-origin: 148px 150px; animation: spinCW 7s linear infinite; }
+    .core-pulse { animation: coreGlow 2.2s ease-in-out infinite; }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes coreGlow { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: 0.3; } }
   </style>
-  <rect width="1000" height="240" rx="18" fill="#050811" stroke="#1e293b"/>
-
-  <!-- Left Neural Core -->
+  <rect width="1000" height="295" rx="16" fill="#060913" stroke="#1e293b" stroke-width="1"/>
   <g>
-    <circle cx="132" cy="124" r="78" fill="none" stroke="#1e293b" stroke-width="1.5"/>
-    <circle cx="132" cy="124" r="52" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4 5"/>
-    <circle cx="132" cy="124" r="28" fill="#0b1224" stroke="#00f2fe" stroke-width="2"/>
-    <text x="132" y="128" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="800" class="mono">STACK</text>
-    <g class="orb1"><circle cx="132" cy="46" r="6" fill="#00f2fe"/><circle cx="210" cy="124" r="5" fill="#ff2a5f"/></g>
-    <g class="orb2"><circle cx="132" cy="176" r="5" fill="#22c55e"/><circle cx="80" cy="124" r="4.5" fill="#f59e0b"/></g>
+    <circle cx="148" cy="150" r="96" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="148" cy="150" r="68" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <circle cx="148" cy="150" r="42" fill="none" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="148" cy="150" r="28" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2" class="core-pulse"/>
+    <text x="148" y="154" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="800" class="mono">STACK</text>
+    <g class="orbit-1"><circle cx="148" cy="54" r="6.5" fill="#38bdf8"/><circle cx="244" cy="150" r="5.5" fill="#ef4444"/></g>
+    <g class="orbit-2"><circle cx="148" cy="218" r="5.5" fill="#22c55e"/><circle cx="80" cy="150" r="5" fill="#f59e0b"/></g>
+    <g class="orbit-3"><circle cx="148" cy="108" r="4" fill="#a855f7"/></g>
   </g>
-
-  <text x="266" y="42" fill="#00f2fe" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">INFINITE TECH ARSENAL // LIVE STREAM</text>
-
-  <!-- Dual-Direction Animated Marquee -->
-  <g clip-path="url(#marqueeClip)">
-    <!-- Row 1: Moving Left (Full-Stack & Languages) -->
-    <g class="mq-left" transform="translate(260, 74)">
-      <g>
-        <rect x="0" y="0" width="110" height="44" rx="10" fill="#0b1224" stroke="#00f2fe" stroke-opacity="0.45"/><text x="55" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">React.js</text>
-        <rect x="124" y="0" width="110" height="44" rx="10" fill="#0b1224" stroke="#00f2fe" stroke-opacity="0.45"/><text x="179" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Next.js</text>
-        <rect x="248" y="0" width="110" height="44" rx="10" fill="#0b1224" stroke="#00f2fe" stroke-opacity="0.45"/><text x="303" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Node.js</text>
-        <rect x="372" y="0" width="110" height="44" rx="10" fill="#0b1224" stroke="#00f2fe" stroke-opacity="0.45"/><text x="427" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Express</text>
-        <rect x="496" y="0" width="124" height="44" rx="10" fill="#0b1224" stroke="#334155"/><text x="558" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">TypeScript</text>
-        <rect x="634" y="0" width="112" height="44" rx="10" fill="#0b1224" stroke="#334155"/><text x="690" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Java DSA</text>
-      </g>
-      <g transform="translate(760, 0)">
-        <rect x="0" y="0" width="110" height="44" rx="10" fill="#0b1224" stroke="#00f2fe" stroke-opacity="0.45"/><text x="55" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">React.js</text>
-        <rect x="124" y="0" width="110" height="44" rx="10" fill="#0b1224" stroke="#00f2fe" stroke-opacity="0.45"/><text x="179" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Next.js</text>
-        <rect x="248" y="0" width="110" height="44" rx="10" fill="#0b1224" stroke="#00f2fe" stroke-opacity="0.45"/><text x="303" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Node.js</text>
-        <rect x="372" y="0" width="110" height="44" rx="10" fill="#0b1224" stroke="#00f2fe" stroke-opacity="0.45"/><text x="427" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Express</text>
-        <rect x="496" y="0" width="124" height="44" rx="10" fill="#0b1224" stroke="#334155"/><text x="558" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">TypeScript</text>
-        <rect x="634" y="0" width="112" height="44" rx="10" fill="#0b1224" stroke="#334155"/><text x="690" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Java DSA</text>
-      </g>
-    </g>
-
-    <!-- Row 2: Moving Right (GenAI, RAG & Databases) -->
-    <g class="mq-right" transform="translate(260, 140)">
-      <g>
-        <rect x="0" y="0" width="118" height="44" rx="10" fill="#0b1224" stroke="#ff2a5f" stroke-opacity="0.5"/><text x="59" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">LLM &amp; RAG</text>
-        <rect x="132" y="0" width="118" height="44" rx="10" fill="#0b1224" stroke="#ff2a5f" stroke-opacity="0.5"/><text x="191" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">LangChain</text>
-        <rect x="264" y="0" width="118" height="44" rx="10" fill="#0b1224" stroke="#ff2a5f" stroke-opacity="0.5"/><text x="323" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Gemini API</text>
-        <rect x="396" y="0" width="112" height="44" rx="10" fill="#0b1224" stroke="#818cf8" stroke-opacity="0.5"/><text x="452" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">MongoDB</text>
-        <rect x="522" y="0" width="118" height="44" rx="10" fill="#0b1224" stroke="#818cf8" stroke-opacity="0.5"/><text x="581" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">PostgreSQL</text>
-        <rect x="654" y="0" width="92" height="44" rx="10" fill="#0b1224" stroke="#818cf8" stroke-opacity="0.5"/><text x="700" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Prisma</text>
-      </g>
-      <g transform="translate(760, 0)">
-        <rect x="0" y="0" width="118" height="44" rx="10" fill="#0b1224" stroke="#ff2a5f" stroke-opacity="0.5"/><text x="59" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">LLM &amp; RAG</text>
-        <rect x="132" y="0" width="118" height="44" rx="10" fill="#0b1224" stroke="#ff2a5f" stroke-opacity="0.5"/><text x="191" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">LangChain</text>
-        <rect x="264" y="0" width="118" height="44" rx="10" fill="#0b1224" stroke="#ff2a5f" stroke-opacity="0.5"/><text x="323" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Gemini API</text>
-        <rect x="396" y="0" width="112" height="44" rx="10" fill="#0b1224" stroke="#818cf8" stroke-opacity="0.5"/><text x="452" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">MongoDB</text>
-        <rect x="522" y="0" width="118" height="44" rx="10" fill="#0b1224" stroke="#818cf8" stroke-opacity="0.5"/><text x="581" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">PostgreSQL</text>
-        <rect x="654" y="0" width="92" height="44" rx="10" fill="#0b1224" stroke="#818cf8" stroke-opacity="0.5"/><text x="700" y="27" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Prisma</text>
-      </g>
-    </g>
-    <rect x="260" y="54" width="716" height="162" fill="url(#fadeEdge)"/>
-  </g>
+  <text x="284" y="46" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">TECH ARSENAL // MERN + GENAI</text>
+  <text x="284" y="80" fill="#64748b" font-size="11.5" font-weight="700" class="mono">LANGUAGES</text>
+  <rect x="284" y="90" width="84" height="32" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="326" y="111" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Java</text>
+  <rect x="378" y="90" width="114" height="32" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="435" y="111" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600" class="sans">JavaScript</text>
+  <rect x="502" y="90" width="114" height="32" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="559" y="111" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600" class="sans">TypeScript</text>
+  <rect x="626" y="90" width="76" height="32" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="664" y="111" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600" class="sans">SQL</text>
+  <text x="284" y="152" fill="#64748b" font-size="11.5" font-weight="700" class="mono">MERN &amp; FULL-STACK</text>
+  <rect x="284" y="162" width="96" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="332" y="183" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">React.js</text>
+  <rect x="390" y="162" width="92" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="436" y="183" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Next.js</text>
+  <rect x="492" y="162" width="96" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="540" y="183" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Node.js</text>
+  <rect x="598" y="162" width="96" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="646" y="183" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Express</text>
+  <rect x="704" y="162" width="106" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="757" y="183" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Tailwind</text>
+  <rect x="820" y="162" width="108" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="874" y="183" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Socket.IO</text>
+  <text x="284" y="224" fill="#64748b" font-size="11.5" font-weight="700" class="mono">GENAI, RAG &amp; DATABASES</text>
+  <rect x="284" y="234" width="106" height="32" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.55"/>
+  <text x="337" y="255" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">LLM &amp; RAG</text>
+  <rect x="400" y="234" width="112" height="32" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.55"/>
+  <text x="456" y="255" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">LangChain</text>
+  <rect x="522" y="234" width="110" height="32" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.55"/>
+  <text x="577" y="255" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Gemini API</text>
+  <rect x="642" y="234" width="104" height="32" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.55"/>
+  <text x="694" y="255" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">MongoDB</text>
+  <rect x="756" y="234" width="112" height="32" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.55"/>
+  <text x="812" y="255" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">PostgreSQL</text>
+  <rect x="878" y="234" width="84" height="32" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.55"/>
+  <text x="920" y="255" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Prisma</text>
 </svg>
