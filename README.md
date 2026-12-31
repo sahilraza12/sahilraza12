@@ -1,31 +1,43 @@
 <!-- Copy this folder's contents into the root of sahilraza12/sahilraza12 -->
 
-<p align="center">
-  <img src="./assets/picture.png" width="190" alt="Sahil Raza profile picture" />
-</p>
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <br />
+      <b>FULL-STACK DEVELOPER // APPLIED GENAI BUILDER</b>
+      <h1>SAHIL RAZA</h1>
+      <h3>Building scalable systems. Shipping real impact.</h3>
+      <p>
+        Full-stack engineer focused on <b>MERN, Next.js, real-time systems</b>,
+        and <b>AI-powered applications</b>. Currently pursuing B.Tech CSE '27.
+      </p>
+      <p>
+        <a href="https://github.com/sahilraza12">
+          <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+        </a>
+        <a href="https://www.linkedin.com/in/sahil-raza-69b651298/">
+          <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+        </a>
+        <a href="mailto:your-email@example.com">
+          <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+        </a>
+      </p>
+      <sub>Open to collaborations · internships · impactful ideas</sub>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./assets/picture.png" width="310" alt="Sahil Raza" />
+      <br />
+      <b>ENGINEER // BUILDER // PROBLEM SOLVER</b>
+    </td>
+  </tr>
+</table>
 
-<h1 align="center">Sahil Raza</h1>
+<br />
 
 <p align="center">
-  <b>Full-Stack Developer • Applied GenAI Builder • Problem Solver</b>
-  <br />
-  Building scalable products, intelligent systems, and experiences that make an impact.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sahil-raza-69b651298/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/sahilraza12">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="./assets/hero.svg?v=1" width="100%" alt="Hi, I'm Sahil Raza — Full-Stack Developer & Applied GenAI Builder. Building scalable web apps and AI-powered systems." />
+  <img src="https://img.shields.io/badge/FOCUS-FULL_STACK-38bdf8?style=flat-square" alt="Full stack" />
+  <img src="https://img.shields.io/badge/SPECIALITY-APPLIED_GENAI-ef4444?style=flat-square" alt="Applied GenAI" />
+  <img src="https://img.shields.io/badge/STACK-MERN_%7C_NEXT.JS-22c55e?style=flat-square" alt="MERN and Next.js" />
 </p>
 
 ---
