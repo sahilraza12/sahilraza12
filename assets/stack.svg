@@ -2,39 +2,26 @@
   <style>
     .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     .mono { font-family: 'Consolas', 'Courier New', monospace; }
-    .orbit-1 { transform-origin: 148px 150px; animation: spinCW 20s linear infinite; }
-    .orbit-2 { transform-origin: 148px 150px; animation: spinCCW 13s linear infinite; }
-    .orbit-3 { transform-origin: 148px 150px; animation: spinCW 8s linear infinite; }
-    .core-pulse { animation: coreGlow 2.4s ease-in-out infinite; }
+    .orbit-1 { transform-origin: 148px 150px; animation: spinCW 18s linear infinite; }
+    .orbit-2 { transform-origin: 148px 150px; animation: spinCCW 11s linear infinite; }
+    .orbit-3 { transform-origin: 148px 150px; animation: spinCW 7s linear infinite; }
+    .core-pulse { animation: coreGlow 2.2s ease-in-out infinite; }
     @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes coreGlow { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: 0.35; } }
+    @keyframes coreGlow { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: 0.3; } }
   </style>
-  <rect width="1000" height="295" rx="16" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
-
-  <!-- Triple-Ring Animated Orbital Reactor -->
+  <rect width="1000" height="295" rx="16" fill="#060913" stroke="#1e293b" stroke-width="1"/>
   <g>
     <circle cx="148" cy="150" r="96" fill="none" stroke="#1e293b" stroke-width="1.5"/>
     <circle cx="148" cy="150" r="68" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5 5"/>
     <circle cx="148" cy="150" r="42" fill="none" stroke="#1e293b" stroke-width="1"/>
     <circle cx="148" cy="150" r="28" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2" class="core-pulse"/>
     <text x="148" y="154" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="800" class="mono">STACK</text>
-    <g class="orbit-1">
-      <circle cx="148" cy="54" r="6.5" fill="#38bdf8"/>
-      <circle cx="244" cy="150" r="5.5" fill="#ef4444"/>
-    </g>
-    <g class="orbit-2">
-      <circle cx="148" cy="218" r="5.5" fill="#22c55e"/>
-      <circle cx="80" cy="150" r="5" fill="#f59e0b"/>
-    </g>
-    <g class="orbit-3">
-      <circle cx="148" cy="108" r="4" fill="#a855f7"/>
-    </g>
+    <g class="orbit-1"><circle cx="148" cy="54" r="6.5" fill="#38bdf8"/><circle cx="244" cy="150" r="5.5" fill="#ef4444"/></g>
+    <g class="orbit-2"><circle cx="148" cy="218" r="5.5" fill="#22c55e"/><circle cx="80" cy="150" r="5" fill="#f59e0b"/></g>
+    <g class="orbit-3"><circle cx="148" cy="108" r="4" fill="#a855f7"/></g>
   </g>
-
   <text x="284" y="46" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">TECH ARSENAL // MERN + GENAI</text>
-
-  <!-- Row 1: Languages -->
   <text x="284" y="80" fill="#64748b" font-size="11.5" font-weight="700" class="mono">LANGUAGES</text>
   <rect x="284" y="90" width="84" height="32" rx="8" fill="#0f172a" stroke="#334155"/>
   <text x="326" y="111" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Java</text>
@@ -44,8 +31,6 @@
   <text x="559" y="111" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600" class="sans">TypeScript</text>
   <rect x="626" y="90" width="76" height="32" rx="8" fill="#0f172a" stroke="#334155"/>
   <text x="664" y="111" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="600" class="sans">SQL</text>
-
-  <!-- Row 2: MERN & Full-Stack -->
   <text x="284" y="152" fill="#64748b" font-size="11.5" font-weight="700" class="mono">MERN &amp; FULL-STACK</text>
   <rect x="284" y="162" width="96" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
   <text x="332" y="183" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">React.js</text>
@@ -59,8 +44,6 @@
   <text x="757" y="183" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Tailwind</text>
   <rect x="820" y="162" width="108" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
   <text x="874" y="183" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Socket.IO</text>
-
-  <!-- Row 3: GenAI, RAG & Databases -->
   <text x="284" y="224" fill="#64748b" font-size="11.5" font-weight="700" class="mono">GENAI, RAG &amp; DATABASES</text>
   <rect x="284" y="234" width="106" height="32" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.55"/>
   <text x="337" y="255" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">LLM &amp; RAG</text>
