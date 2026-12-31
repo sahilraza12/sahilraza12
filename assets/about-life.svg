@@ -1,29 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 256" width="1000" height="256">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280">
   <style>
     .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     .mono { font-family: 'Consolas', 'Courier New', monospace; }
-    .glow-bar { animation: barPulse 2.8s ease-in-out infinite; }
-    @keyframes barPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .glow { animation: gPulse 2.8s ease-in-out infinite; }
+    @keyframes gPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
   </style>
-  <rect width="1000" height="256" rx="16" fill="#060913" stroke="#1e293b" stroke-width="1"/>
-  <rect x="24" y="24" width="464" height="208" rx="14" fill="#0f172a" stroke="#1e293b"/>
-  <rect x="24" y="24" width="4.5" height="208" rx="2" fill="#38bdf8" class="glow-bar"/>
-  <text x="48" y="56" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">01 // EXPERIENCE &amp; ENGINEERING</text>
-  <text x="48" y="84" fill="#f8fafc" font-size="20" font-weight="800" class="sans">What I Build</text>
-  <circle cx="54" cy="118" r="3.5" fill="#38bdf8"/>
-  <text x="68" y="123" fill="#cbd5e1" font-size="14" class="sans">6+ Mos Web Dev Exp @ ANSH InfoTech (5+ Shipped)</text>
-  <circle cx="54" cy="150" r="3.5" fill="#38bdf8"/>
-  <text x="68" y="155" fill="#cbd5e1" font-size="14" class="sans">MERN Stack, Next.js, TypeScript &amp; Real-Time ERPs</text>
-  <circle cx="54" cy="182" r="3.5" fill="#38bdf8"/>
-  <text x="68" y="187" fill="#cbd5e1" font-size="14" class="sans">LLM &amp; RAG Pipelines, LangChain &amp; Vector Search</text>
-  <rect x="512" y="24" width="464" height="208" rx="14" fill="#0f172a" stroke="#1e293b"/>
-  <rect x="512" y="24" width="4.5" height="208" rx="2" fill="#ef4444" class="glow-bar"/>
-  <text x="536" y="56" fill="#f87171" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">02 // EDUCATION &amp; BEYOND</text>
-  <text x="536" y="84" fill="#f8fafc" font-size="20" font-weight="800" class="sans">Outside Shipping Code</text>
-  <circle cx="542" cy="118" r="3.5" fill="#ef4444"/>
-  <text x="556" y="123" fill="#cbd5e1" font-size="14" class="sans">B.Tech CSE · Gulzar Group of Institutes, Ludhiana</text>
-  <circle cx="542" cy="150" r="3.5" fill="#ef4444"/>
-  <text x="556" y="155" fill="#cbd5e1" font-size="14" class="sans">Daily Java DSA, System Architecture &amp; Mentoring</text>
-  <circle cx="542" cy="182" r="3.5" fill="#ef4444"/>
-  <text x="556" y="187" fill="#cbd5e1" font-size="14" class="sans">Strength Training, Nutrition &amp; Music Production</text>
+  <rect width="1000" height="280" rx="18" fill="#050811" stroke="#1e293b"/>
+
+  <!-- Bento Card 1: Full-Stack & Exp -->
+  <rect x="20" y="20" width="470" height="174" rx="14" fill="#0b1224" stroke="#1e293b"/>
+  <rect x="20" y="20" width="4" height="174" rx="2" fill="#00f2fe" class="glow"/>
+  <text x="42" y="50" fill="#00f2fe" font-size="11.5" font-weight="700" letter-spacing="1.8" class="mono">01 // FULL-STACK &amp; EXPERIENCE</text>
+  <text x="42" y="78" fill="#f8fafc" font-size="19" font-weight="800" class="sans">ANSH InfoTech · 6+ Mos Exp</text>
+  <text x="42" y="108" fill="#cbd5e1" font-size="13.5" class="sans">• Shipped 5+ production &amp; client web apps (MERN, Next.js)</text>
+  <text x="42" y="134" fill="#cbd5e1" font-size="13.5" class="sans">• Built Real-Time ERPs, LMS, Socket.IO &amp; JWT Auth flows</text>
+  <text x="42" y="160" fill="#cbd5e1" font-size="13.5" class="sans">• Mentored 5+ junior interns in Java OOPs, DSA &amp; MERN</text>
+
+  <!-- Bento Card 2: Applied GenAI -->
+  <rect x="510" y="20" width="470" height="174" rx="14" fill="#0b1224" stroke="#1e293b"/>
+  <rect x="510" y="20" width="4" height="174" rx="2" fill="#ff2a5f" class="glow"/>
+  <text x="532" y="50" fill="#ff2a5f" font-size="11.5" font-weight="700" letter-spacing="1.8" class="mono">02 // APPLIED GENAI &amp; SYSTEMS</text>
+  <text x="532" y="78" fill="#f8fafc" font-size="19" font-weight="800" class="sans">LLM &amp; RAG Pipelines</text>
+  <text x="532" y="108" fill="#cbd5e1" font-size="13.5" class="sans">• LangChain, Google Gemini API &amp; Atlas Vector Search</text>
+  <text x="532" y="134" fill="#cbd5e1" font-size="13.5" class="sans">• Voice-Activated AI Assistants &amp; E2E Encrypted Chat</text>
+  <text x="532" y="160" fill="#cbd5e1" font-size="13.5" class="sans">• B.Tech CSE '27 @ Gulzar Group of Institutes, Ludhiana</text>
+
+  <!-- Bento Card 3: Bottom Lifestyle Strip -->
+  <rect x="20" y="210" width="960" height="50" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="42" y="240" fill="#818cf8" font-size="12" font-weight="700" letter-spacing="1.4" class="mono">BEYOND CODE //</text>
+  <text x="172" y="240" fill="#cbd5e1" font-size="13.5" font-weight="600" class="sans">Daily Java DSA Grind   ·   Strength Training &amp; Nutrition   ·   Singing &amp; BGM Production   ·   SaaS Prototyping</text>
 </svg>
