@@ -1,8 +1,34 @@
 <!-- Copy this folder's contents into the root of sahilraza12/sahilraza12 -->
 
 <p align="center">
+  <img src="./assets/picture.png" width="190" alt="Sahil Raza profile picture" />
+</p>
+
+<h1 align="center">Sahil Raza</h1>
+
+<p align="center">
+  <b>Full-Stack Developer • Applied GenAI Builder • Problem Solver</b>
+  <br />
+  Building scalable products, intelligent systems, and experiences that make an impact.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sahil-raza-69b651298/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/sahilraza12">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
   <img src="./assets/hero.svg?v=1" width="100%" alt="Hi, I'm Sahil Raza — Full-Stack Developer & Applied GenAI Builder. Building scalable web apps and AI-powered systems." />
 </p>
+
+---
 
 <img src="./assets/about-life.svg?v=1" width="100%" alt="Full-stack web development, Applied GenAI and RAG pipelines, real-time systems. Beyond code: Java DSA, strength training, and music composition." />
 
