@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210">
+  <style>
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Consolas', 'Courier New', monospace; }
+    .arrow { animation: nudge 1.8s ease-in-out infinite; }
+    @keyframes nudge { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(5px); } }
+  </style>
+  <rect width="1000" height="210" rx="16" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
+  <text x="36" y="48" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">CONNECT // LET'S BUILD WHAT'S NEXT</text>
+  <text x="36" y="76" fill="#f8fafc" font-size="22" font-weight="800" class="sans">Open to SDE roles, full-stack projects &amp; engineering collaborations</text>
+  <rect x="36" y="102" width="218" height="78" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="56" y="134" fill="#38bdf8" font-size="15" font-weight="700" class="sans">LinkedIn</text>
+  <text x="56" y="158" fill="#94a3b8" font-size="12" class="mono">/in/sahil-raza</text>
+  <text x="220" y="148" fill="#38bdf8" font-size="18" font-weight="700" class="arrow">→</text>
+  <rect x="272" y="102" width="218" height="78" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="292" y="134" fill="#f8fafc" font-size="15" font-weight="700" class="sans">GitHub</text>
+  <text x="292" y="158" fill="#94a3b8" font-size="12" class="mono">@sahilraza12</text>
+  <text x="456" y="148" fill="#f8fafc" font-size="18" font-weight="700" class="arrow">→</text>
+  <rect x="508" y="102" width="218" height="78" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="528" y="134" fill="#f59e0b" font-size="15" font-weight="700" class="sans">LeetCode</text>
+  <text x="528" y="158" fill="#94a3b8" font-size="12" class="mono">Java DSA Grind</text>
+  <text x="692" y="148" fill="#f59e0b" font-size="18" font-weight="700" class="arrow">→</text>
+  <rect x="744" y="102" width="220" height="78" rx="12" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.45"/>
+  <text x="764" y="134" fill="#f87171" font-size="15" font-weight="700" class="sans">Direct Contact</text>
+  <text x="764" y="158" fill="#94a3b8" font-size="12" class="mono">Drop a message</text>
+  <text x="928" y="148" fill="#f87171" font-size="18" font-weight="700" class="arrow">→</text>
+</svg>

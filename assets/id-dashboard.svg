@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+  <style>
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Consolas', 'Courier New', monospace; }
+    .swing { transform-origin: 180px 18px; animation: idSwing 4.6s ease-in-out infinite; }
+    @keyframes idSwing { 0%, 100% { transform: rotate(-2.2deg); } 50% { transform: rotate(2.2deg); } }
+  </style>
+  <rect width="1000" height="300" rx="16" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
+  <g class="swing">
+    <rect x="171" y="0" width="18" height="34" fill="#ef4444"/>
+    <rect x="160" y="28" width="40" height="14" rx="4" fill="#334155"/>
+    <rect x="70" y="42" width="220" height="232" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="70" y="42" width="220" height="40" rx="14" fill="#1e293b"/>
+    <rect x="70" y="66" width="220" height="16" fill="#1e293b"/>
+    <text x="180" y="67" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">BUILDER ID // 2027</text>
+    <circle cx="180" cy="126" r="32" fill="#0b1120" stroke="#ef4444" stroke-width="2"/>
+    <text x="180" y="135" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="800" class="sans">SR</text>
+    <text x="180" y="182" text-anchor="middle" fill="#f8fafc" font-size="18" font-weight="800" class="sans">SAHIL RAZA</text>
+    <text x="180" y="202" text-anchor="middle" fill="#94a3b8" font-size="12" class="mono">B.Tech CSE · Final Year</text>
+    <rect x="94" y="222" width="172" height="28" rx="6" fill="#052e16" stroke="#22c55e" stroke-opacity="0.5"/>
+    <text x="180" y="240" text-anchor="middle" fill="#4ade80" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">OPEN TO SDE ROLES</text>
+  </g>
+  <text x="340" y="54" fill="#f87171" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">PUBLIC DASHBOARD // SNAPSHOT</text>
+  <text x="340" y="84" fill="#f8fafc" font-size="24" font-weight="800" class="sans">Builder Metrics &amp; Credentials</text>
+  <rect x="340" y="110" width="192" height="144" rx="14" fill="#0f172a" stroke="#1e293b"/>
+  <text x="364" y="164" fill="#38bdf8" font-size="40" font-weight="800" class="sans">6+</text>
+  <text x="364" y="196" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Client &amp; Prod Apps</text>
+  <text x="364" y="218" fill="#94a3b8" font-size="12" class="sans">Shipped in internship</text>
+  <text x="364" y="234" fill="#94a3b8" font-size="12" class="sans">&amp; personal builds</text>
+  <rect x="552" y="110" width="192" height="144" rx="14" fill="#0f172a" stroke="#1e293b"/>
+  <text x="576" y="164" fill="#ef4444" font-size="40" font-weight="800" class="sans">3x</text>
+  <text x="576" y="196" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Hackathon Wins</text>
+  <text x="576" y="218" fill="#94a3b8" font-size="12" class="sans">Runner-Up &amp; Top 5</text>
+  <text x="576" y="234" fill="#94a3b8" font-size="12" class="sans">across 60+ teams</text>
+  <rect x="764" y="110" width="192" height="144" rx="14" fill="#0f172a" stroke="#1e293b"/>
+  <text x="788" y="164" fill="#38bdf8" font-size="40" font-weight="800" class="sans">OCI</text>
+  <text x="788" y="196" fill="#f8fafc" font-size="14" font-weight="700" class="sans">Cloud Certified</text>
+  <text x="788" y="218" fill="#94a3b8" font-size="12" class="sans">Oracle Cloud Infra</text>
+  <text x="788" y="234" fill="#94a3b8" font-size="12" class="sans">Dev &amp; Foundations</text>
+</svg>

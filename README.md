@@ -1,49 +1,35 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=500&height=50&lines=I'M+SAHIL+RAZA;MERN+Full+Stack+Developer;Java+%26+DSA+Enthusiast;Web+Dev+Intern+@+ANSH+InfoTech" alt="Typing Effect" />
-</p>
+<!-- Copy this folder's contents into the root of sahilraza12/sahilraza12 -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MERN-FULLSTACK-blue?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/JAVA-DSA-orange?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/WEB_DEV-INTERN-green?style=for-the-badge&logo=ansible&logoColor=white" />
+  <img src="./assets/hero.svg?v=1" width="100%" alt="Hi, I'm Sahil Raza — Full-Stack Developer & Applied GenAI Builder. Building scalable web apps and AI-powered systems." />
 </p>
 
----
+<img src="./assets/about-life.svg?v=1" width="100%" alt="Full-stack web development, Applied GenAI and RAG pipelines, real-time systems. Beyond code: Java DSA, strength training, and music composition." />
 
-## 💻 Professional Summary
+<img src="./assets/stack.svg?v=1" width="100%" alt="My stack: Java, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, PostgreSQL, Prisma, Tailwind CSS, Gemini API, and LangChain." />
 
-I am a 4th-year B.Tech Computer Science student and a MERN Full Stack Developer currently expanding my expertise through a Web Development Internship at **ANSH InfoTech**. My core strengths lie in building robust web applications, solving complex problems with Java & Data Structures, and writing clean, scalable code.
+### Things I've built
 
-* 🎯 **Focus:** Full Stack Development, MERN Stack, and Java DSA.
-* ⚡ **Expertise:** JavaScript, Python, React, Node.js, and MongoDB.
-* 🛠️ **Tools & Technologies:** Git, GitHub, MongoDB Atlas, Postman, VS Code.
-* 🤝 **Connect:** Open to software engineering opportunities and collaborations.
+| Project | What it does | Focus |
+| :--- | :--- | :--- |
+| [**J.A.R.V.I.S. AI & Enclave**](https://github.com/sahilraza12) | Voice-activated AI assistant & E2E encrypted real-time chat (ECDH + AES-256-GCM) | GenAI + Security |
+| [**VIQ LMS & SHIMT ERP**](https://github.com/sahilraza12) | Full-stack LMS (Next.js, Prisma, Postgres) & College ERP with Socket.IO + Face Auth | Full-Stack + Real-Time |
+| [**Humrah**](https://humrah-frontend.vercel.app) | Full-stack MERN travel platform with JWT authentication & Nodemailer OTP flows | MERN + REST APIs |
+| [**Online Exam Portal**](https://online-exam-portal-dc1f.vercel.app) | Full-stack online assessment, test management, and automated scoring platform | Full-Stack Web |
 
----
+<img src="./assets/id-dashboard.svg?v=1" width="100%" alt="Sahil's builder ID and highlights. 6+ client & production projects, 3x Hackathon Finalist/Runner-Up, Oracle Cloud Infrastructure Certified." />
 
-## 🛠️ Development & Engineering Arsenal
+### A city built one contribution at a time
 
-| 🌐 Frontend | ⚙️ Backend & DB | 🚀 Languages & DSA | 🛠️ Tooling & DevOps |
-| :--- | :--- | :--- | :--- |
-| HTML, CSS, JavaScript | Node.js, Express.js | Java | Git, GitHub |
-| React.js, Tailwind CSS | MongoDB, MongoDB Atlas | DSA| VS Code, Postman |
-| Responsive UI/UX | RESTful APIs | JAVA / Problem Solving | Google Cloud / CLI |
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="Sahil Raza's public GitHub contributions as a 3D night-view city. Refreshed daily by GitHub Actions." />
 
----
+<img src="./assets/connect.svg?v=1" width="100%" alt="Let's build what's next. Connect on LinkedIn, GitHub, or LeetCode using the links below." />
 
-## 🏆 Education & Professional Experience
-
-<p>
-  <img src="https://img.shields.io/badge/B.TECH_CSE-4TH_YEAR-blue?style=flat-square&logo=bookstack" />
-  <img src="https://img.shields.io/badge/ANSH_INFOTECH-WEB_DEV_INTERN-orange?style=flat-square&logo=letsencrypt" />
-  <img src="https://img.shields.io/badge/JAVA_DSA-PROBLEM_SOLVING-red?style=flat-square&logo=codeforces" />
-  <img src="https://img.shields.io/badge/MERN_STACK-DEVELOPER-green?style=flat-square&logo=mongodb" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/sahil-raza-69b651298/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/sahilraza12">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/">LeetCode</a> &nbsp;·&nbsp;
+  <a href="mailto:your-email@example.com">Email</a>
 </p>
 
----
-
-## 💻 Technical Ecosystem
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,java,python,git,github,vscode,postman,linux" />
-</p>
+<p align="center"><sub>Building with intent. Shipping clean code.</sub></p>
