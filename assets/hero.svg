@@ -1,70 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="55%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#130c14"/>
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#160b14"/>
     </linearGradient>
     <linearGradient id="redBlue" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
       <stop offset="100%" stop-color="#ef4444"/>
     </linearGradient>
     <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.5"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.45"/>
     </pattern>
     <clipPath id="cardClip">
-      <rect width="1000" height="320" rx="18"/>
+      <rect width="1000" height="330" rx="18"/>
     </clipPath>
   </defs>
   <style>
-    .font-sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-    .font-mono { font-family: 'Consolas', 'Courier New', monospace; }
-    .role { opacity: 0; animation: roleCycle 9s infinite; }
-    .role-1 { animation-delay: 0s; }
-    .role-2 { animation-delay: 3s; }
-    .role-3 { animation-delay: 6s; }
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Consolas', 'Courier New', monospace; }
+    .role { opacity: 0; animation: roleCycle 12s infinite; }
+    .r1 { animation-delay: 0s; }
+    .r2 { animation-delay: 3s; }
+    .r3 { animation-delay: 6s; }
+    .r4 { animation-delay: 9s; }
     @keyframes roleCycle {
-      0%, 4% { opacity: 0; transform: translateY(8px); }
-      10%, 28% { opacity: 1; transform: translateY(0px); }
-      34%, 100% { opacity: 0; transform: translateY(-8px); }
+      0%, 3% { opacity: 0; transform: translateY(10px); }
+      8%, 22% { opacity: 1; transform: translateY(0px); }
+      26%, 100% { opacity: 0; transform: translateY(-10px); }
     }
-    .pulse { animation: pulseDot 2s ease-in-out infinite; }
-    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-    .sweep { animation: lightSweep 5.5s ease-in-out infinite; }
-    @keyframes lightSweep { 0% { transform: translateX(-350px); } 100% { transform: translateX(1200px); } }
+    .pulse { animation: pulseDot 1.8s ease-in-out infinite; }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .sweep { animation: lightSweep 5s ease-in-out infinite; }
+    @keyframes lightSweep { 0% { transform: translateX(-350px); } 100% { transform: translateX(1250px); } }
+    .spin-slow { transform-origin: 102px 102px; animation: spinCW 16s linear infinite; }
+    .spin-rev { transform-origin: 102px 102px; animation: spinCCW 10s linear infinite; }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    .float { animation: floatY 3.6s ease-in-out infinite; }
+    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
   </style>
   <g clip-path="url(#cardClip)">
-    <rect width="1000" height="320" fill="url(#bgGrad)"/>
-    <rect width="1000" height="320" fill="url(#grid)"/>
-    <circle cx="120" cy="40" r="180" fill="#38bdf8" opacity="0.08"/>
-    <circle cx="880" cy="280" r="190" fill="#ef4444" opacity="0.11"/>
-    <rect x="0" y="0" width="1000" height="3" fill="url(#redBlue)"/>
-    <rect x="52" y="42" width="232" height="28" rx="14" fill="#111827" stroke="#1e293b" stroke-width="1"/>
-    <circle cx="70" cy="56" r="4.5" fill="#22c55e" class="pulse"/>
-    <text x="84" y="60" fill="#cbd5e1" font-size="11.5" font-weight="600" letter-spacing="1.2" class="font-mono">ONLINE · SAHILRAZA12</text>
-    <text x="52" y="132" fill="#f8fafc" font-size="46" font-weight="800" class="font-sans">Hi, I'm Sahil Raza</text>
-    <g class="role role-1"><text x="52" y="176" fill="#38bdf8" font-size="22" font-weight="700" class="font-sans">Full-Stack Web Developer (MERN &amp; Next.js)</text></g>
-    <g class="role role-2"><text x="52" y="176" fill="#f87171" font-size="22" font-weight="700" class="font-sans">Applied GenAI &amp; RAG Systems Builder</text></g>
-    <g class="role role-3"><text x="52" y="176" fill="#38bdf8" font-size="22" font-weight="700" class="font-sans">Java &amp; DSA Problem Solver · B.Tech CSE '27</text></g>
-    <text x="52" y="220" fill="#94a3b8" font-size="15.5" class="font-sans">Engineering scalable web applications, real-time ERPs, and AI-powered tools.</text>
-    <rect x="52" y="248" width="142" height="30" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4"/>
-    <text x="123" y="268" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" class="font-mono">MERN + NEXT.JS</text>
-    <rect x="206" y="248" width="136" height="30" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.45"/>
-    <text x="274" y="268" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" class="font-mono">APPLIED GENAI</text>
-    <rect x="354" y="248" width="128" height="30" rx="8" fill="#0f172a" stroke="#334155"/>
-    <text x="418" y="268" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="600" class="font-mono">JAVA + DSA</text>
-    <g transform="translate(740, 58)">
-      <rect x="0" y="0" width="204" height="204" rx="26" fill="#0b1120" stroke="url(#redBlue)" stroke-width="2"/>
-      <circle cx="102" cy="102" r="76" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="6 6"/>
-      <text x="102" y="122" text-anchor="middle" fill="#f8fafc" font-size="68" font-weight="900" letter-spacing="-2" class="font-sans">SR</text>
-      <text x="102" y="162" text-anchor="middle" fill="#ef4444" font-size="11" font-weight="700" letter-spacing="2.5" class="font-mono">REDLINE // DEV</text>
+    <rect width="1000" height="330" fill="url(#bgGrad)"/>
+    <rect width="1000" height="330" fill="url(#grid)"/>
+    <circle cx="110" cy="30" r="190" fill="#38bdf8" opacity="0.09"/>
+    <circle cx="880" cy="290" r="200" fill="#ef4444" opacity="0.12"/>
+    <rect x="0" y="0" width="1000" height="3.5" fill="url(#redBlue)"/>
+
+    <!-- Status Pill -->
+    <rect x="52" y="38" width="318" height="28" rx="14" fill="#0b1120" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="70" cy="52" r="4.5" fill="#22c55e" class="pulse"/>
+    <text x="84" y="56" fill="#cbd5e1" font-size="11.5" font-weight="700" letter-spacing="1.1" class="mono">OPEN TO WORK · LUDHIANA / HYBRID</text>
+
+    <!-- Main Name -->
+    <text x="52" y="128" fill="#f8fafc" font-size="48" font-weight="800" class="sans">Hi, I'm Sahil Raza</text>
+
+    <!-- 4-Role Animated Carousel -->
+    <g class="role r1"><text x="52" y="172" fill="#38bdf8" font-size="22" font-weight="700" class="sans">Full-Stack &amp; GenAI Developer</text></g>
+    <g class="role r2"><text x="52" y="172" fill="#f87171" font-size="22" font-weight="700" class="sans">MERN Stack · React · Node.js · MongoDB</text></g>
+    <g class="role r3"><text x="52" y="172" fill="#38bdf8" font-size="22" font-weight="700" class="sans">LLM &amp; RAG Pipelines · LangChain Builder</text></g>
+    <g class="role r4"><text x="52" y="172" fill="#f87171" font-size="22" font-weight="700" class="sans">6+ Mos Web Dev Exp @ ANSH InfoTech</text></g>
+
+    <!-- Subtitle -->
+    <text x="52" y="216" fill="#94a3b8" font-size="15" class="sans">Shipping production MERN apps, real-time ERPs, and intelligent RAG systems.</text>
+
+    <!-- Skill Highlight Pills -->
+    <rect x="52" y="246" width="128" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="116" y="267" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700" class="mono">MERN STACK</text>
+
+    <rect x="192" y="246" width="144" height="32" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.5"/>
+    <text x="264" y="267" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700" class="mono">LLM &amp; RAG AI</text>
+
+    <rect x="348" y="246" width="122" height="32" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="409" y="267" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700" class="mono">LANGCHAIN</text>
+
+    <rect x="482" y="246" width="116" height="32" rx="8" fill="#0f172a" stroke="#334155"/>
+    <text x="540" y="267" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="700" class="mono">JAVA + DSA</text>
+
+    <!-- Right Animated Emblem -->
+    <g transform="translate(740, 62)">
+      <g class="float">
+        <rect x="0" y="0" width="204" height="204" rx="28" fill="#0b1120" stroke="url(#redBlue)" stroke-width="2"/>
+        <circle cx="102" cy="102" r="82" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="10 8" opacity="0.5" class="spin-slow"/>
+        <circle cx="102" cy="102" r="66" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 10" opacity="0.6" class="spin-rev"/>
+        <text x="102" y="120" text-anchor="middle" fill="#f8fafc" font-size="66" font-weight="900" letter-spacing="-2" class="sans">SR</text>
+        <text x="102" y="158" text-anchor="middle" fill="#ef4444" font-size="11" font-weight="700" letter-spacing="2.4" class="mono">GENAI // MERN</text>
+      </g>
     </g>
-    <polygon points="0,0 160,0 60,320 -100,320" fill="url(#sweepGrad)" class="sweep"/>
+
+    <!-- Light Sweep -->
+    <polygon points="0,0 180,0 70,330 -110,330" fill="url(#sweepGrad)" class="sweep"/>
   </g>
-  <rect x="0.5" y="0.5" width="999" height="319" rx="18" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="999" height="329" rx="18" fill="none" stroke="#1e293b" stroke-width="1"/>
 </svg>

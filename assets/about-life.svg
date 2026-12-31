@@ -1,27 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 256" width="1000" height="256">
   <style>
     .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     .mono { font-family: 'Consolas', 'Courier New', monospace; }
+    .glow-bar { animation: barPulse 3s ease-in-out infinite; }
+    @keyframes barPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
   </style>
-  <rect width="1000" height="250" rx="16" fill="#090d16" stroke="#1e293b" stroke-width="1"/>
-  <rect x="24" y="24" width="464" height="202" rx="14" fill="#0f172a" stroke="#1e293b"/>
-  <rect x="24" y="24" width="4" height="202" rx="2" fill="#38bdf8"/>
-  <text x="48" y="56" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">01 // ENGINEERING FOCUS</text>
-  <text x="48" y="84" fill="#f8fafc" font-size="20" font-weight="700" class="sans">What I Build</text>
-  <circle cx="54" cy="116" r="3.5" fill="#38bdf8"/>
-  <text x="68" y="121" fill="#cbd5e1" font-size="14" class="sans">Production Full-Stack Apps (MERN, Next.js, TypeScript)</text>
-  <circle cx="54" cy="148" r="3.5" fill="#38bdf8"/>
-  <text x="68" y="153" fill="#cbd5e1" font-size="14" class="sans">Applied GenAI, RAG Pipelines &amp; Vector Search</text>
-  <circle cx="54" cy="180" r="3.5" fill="#38bdf8"/>
-  <text x="68" y="185" fill="#cbd5e1" font-size="14" class="sans">Real-Time ERPs, Socket.IO &amp; Secure Auth Systems</text>
-  <rect x="512" y="24" width="464" height="202" rx="14" fill="#0f172a" stroke="#1e293b"/>
-  <rect x="512" y="24" width="4" height="202" rx="2" fill="#ef4444"/>
-  <text x="536" y="56" fill="#f87171" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">02 // BEYOND THE EDITOR</text>
-  <text x="536" y="84" fill="#f8fafc" font-size="20" font-weight="700" class="sans">Outside Shipping Code</text>
-  <circle cx="542" cy="116" r="3.5" fill="#ef4444"/>
-  <text x="556" y="121" fill="#cbd5e1" font-size="14" class="sans">Daily Java DSA, System Architecture &amp; Mentoring Peers</text>
-  <circle cx="542" cy="148" r="3.5" fill="#ef4444"/>
-  <text x="556" y="153" fill="#cbd5e1" font-size="14" class="sans">Strength Training, Hypertrophy &amp; High-Protein Cooking</text>
-  <circle cx="542" cy="180" r="3.5" fill="#ef4444"/>
-  <text x="556" y="185" fill="#cbd5e1" font-size="14" class="sans">Singing, BGM Production &amp; Experimental AI Music</text>
+  <rect width="1000" height="256" rx="16" fill="#070b14" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Left Card -->
+  <rect x="24" y="24" width="464" height="208" rx="14" fill="#0f172a" stroke="#1e293b"/>
+  <rect x="24" y="24" width="4.5" height="208" rx="2" fill="#38bdf8" class="glow-bar"/>
+  <text x="48" y="56" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">01 // EXPERIENCE &amp; ENGINEERING</text>
+  <text x="48" y="84" fill="#f8fafc" font-size="20" font-weight="800" class="sans">What I Build</text>
+
+  <circle cx="54" cy="118" r="3.5" fill="#38bdf8"/>
+  <text x="68" y="123" fill="#cbd5e1" font-size="14" class="sans">6+ Mos Web Dev Exp @ ANSH InfoTech (5+ Shipped)</text>
+  <circle cx="54" cy="150" r="3.5" fill="#38bdf8"/>
+  <text x="68" y="155" fill="#cbd5e1" font-size="14" class="sans">MERN Stack, Next.js, TypeScript &amp; Real-Time ERPs</text>
+  <circle cx="54" cy="182" r="3.5" fill="#38bdf8"/>
+  <text x="68" y="187" fill="#cbd5e1" font-size="14" class="sans">LLM &amp; RAG Pipelines, LangChain &amp; Vector Search</text>
+
+  <!-- Right Card -->
+  <rect x="512" y="24" width="464" height="208" rx="14" fill="#0f172a" stroke="#1e293b"/>
+  <rect x="512" y="24" width="4.5" height="208" rx="2" fill="#ef4444" class="glow-bar"/>
+  <text x="536" y="56" fill="#f87171" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">02 // EDUCATION &amp; BEYOND</text>
+  <text x="536" y="84" fill="#f8fafc" font-size="20" font-weight="800" class="sans">Outside Shipping Code</text>
+
+  <circle cx="542" cy="118" r="3.5" fill="#ef4444"/>
+  <text x="556" y="123" fill="#cbd5e1" font-size="14" class="sans">B.Tech CSE · Gulzar Group of Institutes, Ludhiana</text>
+  <circle cx="542" cy="150" r="3.5" fill="#ef4444"/>
+  <text x="556" y="155" fill="#cbd5e1" font-size="14" class="sans">Daily Java DSA, System Architecture &amp; Mentoring</text>
+  <circle cx="542" cy="182" r="3.5" fill="#ef4444"/>
+  <text x="556" y="187" fill="#cbd5e1" font-size="14" class="sans">Strength Training, Nutrition &amp; Music Production</text>
 </svg>
